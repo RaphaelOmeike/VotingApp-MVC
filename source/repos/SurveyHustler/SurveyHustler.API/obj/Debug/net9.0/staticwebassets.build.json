@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "U83yqXLlfU5y8eXDuuzX8/XFypd1Z1mBo33S8fVtfhQ=",
+  "Source": "SurveyHustler.API",
+  "BasePath": "_content/SurveyHustler.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

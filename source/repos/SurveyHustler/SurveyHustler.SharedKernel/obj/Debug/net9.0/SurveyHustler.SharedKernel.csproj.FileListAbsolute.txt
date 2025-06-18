@@ -1,0 +1,11 @@
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.SharedKernel\bin\Debug\net9.0\SurveyHustler.SharedKernel.deps.json
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.SharedKernel\bin\Debug\net9.0\SurveyHustler.SharedKernel.dll
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.SharedKernel\bin\Debug\net9.0\SurveyHustler.SharedKernel.pdb
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.SharedKernel\obj\Debug\net9.0\SurveyHustler.SharedKernel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.SharedKernel\obj\Debug\net9.0\SurveyHustler.SharedKernel.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.SharedKernel\obj\Debug\net9.0\SurveyHustler.SharedKernel.AssemblyInfo.cs
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.SharedKernel\obj\Debug\net9.0\SurveyHustler.SharedKernel.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.SharedKernel\obj\Debug\net9.0\SurveyHustler.SharedKernel.dll
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.SharedKernel\obj\Debug\net9.0\refint\SurveyHustler.SharedKernel.dll
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.SharedKernel\obj\Debug\net9.0\SurveyHustler.SharedKernel.pdb
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.SharedKernel\obj\Debug\net9.0\ref\SurveyHustler.SharedKernel.dll

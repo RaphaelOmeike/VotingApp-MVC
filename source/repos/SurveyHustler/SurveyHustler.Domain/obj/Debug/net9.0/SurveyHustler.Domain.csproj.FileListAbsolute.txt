@@ -1,0 +1,15 @@
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Domain\bin\Debug\net9.0\SurveyHustler.Domain.deps.json
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Domain\bin\Debug\net9.0\SurveyHustler.Domain.dll
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Domain\bin\Debug\net9.0\SurveyHustler.Domain.pdb
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Domain\bin\Debug\net9.0\SurveyHustler.SharedKernel.dll
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Domain\bin\Debug\net9.0\SurveyHustler.SharedKernel.pdb
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Domain\obj\Debug\net9.0\SurveyHustler.Domain.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Domain\obj\Debug\net9.0\SurveyHustler.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Domain\obj\Debug\net9.0\SurveyHustler.Domain.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Domain\obj\Debug\net9.0\SurveyHustler.Domain.AssemblyInfo.cs
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Domain\obj\Debug\net9.0\SurveyHustler.Domain.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Domain\obj\Debug\net9.0\SurveyHu.D52A6440.Up2Date
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Domain\obj\Debug\net9.0\SurveyHustler.Domain.dll
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Domain\obj\Debug\net9.0\refint\SurveyHustler.Domain.dll
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Domain\obj\Debug\net9.0\SurveyHustler.Domain.pdb
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Domain\obj\Debug\net9.0\ref\SurveyHustler.Domain.dll

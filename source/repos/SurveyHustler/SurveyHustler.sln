@@ -1,0 +1,59 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SurveyHustler.Domain", "SurveyHustler.Domain\SurveyHustler.Domain.csproj", "{949A4224-131E-486E-9374-8335F85CD43F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SurveyHustler.Application", "SurveyHustler.Application\SurveyHustler.Application.csproj", "{1F6C405A-950E-48F2-9E62-755070F80CBB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SurveyHustler.Infrastructure", "SurveyHustler.Infrastructure\SurveyHustler.Infrastructure.csproj", "{3EC04F15-B1AA-4175-A6DF-9841DF4C4808}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{DE11ECA4-239A-4502-BCF2-EE3F774FAD7A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{11698B2E-875C-4725-834B-F0266DD28AA6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "docs", "docs", "{D88589B6-50F2-497C-877B-BB83E3845073}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SurveyHustler.API", "SurveyHustler.API\SurveyHustler.API.csproj", "{BC2DC356-65A6-4E29-B4C2-B333ED38A378}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SurveyHustler.SharedKernel", "SurveyHustler.SharedKernel\SurveyHustler.SharedKernel.csproj", "{AEBF7BAA-0ACE-45FA-9816-F96CD08E2F83}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{949A4224-131E-486E-9374-8335F85CD43F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{949A4224-131E-486E-9374-8335F85CD43F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{949A4224-131E-486E-9374-8335F85CD43F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{949A4224-131E-486E-9374-8335F85CD43F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F6C405A-950E-48F2-9E62-755070F80CBB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F6C405A-950E-48F2-9E62-755070F80CBB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F6C405A-950E-48F2-9E62-755070F80CBB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F6C405A-950E-48F2-9E62-755070F80CBB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3EC04F15-B1AA-4175-A6DF-9841DF4C4808}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3EC04F15-B1AA-4175-A6DF-9841DF4C4808}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3EC04F15-B1AA-4175-A6DF-9841DF4C4808}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3EC04F15-B1AA-4175-A6DF-9841DF4C4808}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BC2DC356-65A6-4E29-B4C2-B333ED38A378}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC2DC356-65A6-4E29-B4C2-B333ED38A378}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC2DC356-65A6-4E29-B4C2-B333ED38A378}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC2DC356-65A6-4E29-B4C2-B333ED38A378}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AEBF7BAA-0ACE-45FA-9816-F96CD08E2F83}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AEBF7BAA-0ACE-45FA-9816-F96CD08E2F83}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AEBF7BAA-0ACE-45FA-9816-F96CD08E2F83}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AEBF7BAA-0ACE-45FA-9816-F96CD08E2F83}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{949A4224-131E-486E-9374-8335F85CD43F} = {DE11ECA4-239A-4502-BCF2-EE3F774FAD7A}
+		{1F6C405A-950E-48F2-9E62-755070F80CBB} = {DE11ECA4-239A-4502-BCF2-EE3F774FAD7A}
+		{3EC04F15-B1AA-4175-A6DF-9841DF4C4808} = {DE11ECA4-239A-4502-BCF2-EE3F774FAD7A}
+		{BC2DC356-65A6-4E29-B4C2-B333ED38A378} = {DE11ECA4-239A-4502-BCF2-EE3F774FAD7A}
+		{AEBF7BAA-0ACE-45FA-9816-F96CD08E2F83} = {DE11ECA4-239A-4502-BCF2-EE3F774FAD7A}
+	EndGlobalSection
+EndGlobal

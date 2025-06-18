@@ -1,0 +1,17 @@
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Application\bin\Debug\net9.0\SurveyHustler.Application.deps.json
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Application\bin\Debug\net9.0\SurveyHustler.Application.dll
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Application\bin\Debug\net9.0\SurveyHustler.Application.pdb
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Application\bin\Debug\net9.0\SurveyHustler.Domain.dll
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Application\bin\Debug\net9.0\SurveyHustler.SharedKernel.dll
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Application\bin\Debug\net9.0\SurveyHustler.Domain.pdb
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Application\bin\Debug\net9.0\SurveyHustler.SharedKernel.pdb
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Application\obj\Debug\net9.0\SurveyHustler.Application.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Application\obj\Debug\net9.0\SurveyHustler.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Application\obj\Debug\net9.0\SurveyHustler.Application.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Application\obj\Debug\net9.0\SurveyHustler.Application.AssemblyInfo.cs
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Application\obj\Debug\net9.0\SurveyHustler.Application.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Application\obj\Debug\net9.0\SurveyHu.5E579119.Up2Date
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Application\obj\Debug\net9.0\SurveyHustler.Application.dll
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Application\obj\Debug\net9.0\refint\SurveyHustler.Application.dll
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Application\obj\Debug\net9.0\SurveyHustler.Application.pdb
+C:\Users\USER\source\repos\SurveyHustler\SurveyHustler.Application\obj\Debug\net9.0\ref\SurveyHustler.Application.dll
